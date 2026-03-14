@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+
+
+/* GENERAL STYLES */
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f0f0;
+}
